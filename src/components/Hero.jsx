@@ -7,8 +7,6 @@ function Hero() {
       <div className="container">
         <div className="hero-inner">
           <div className="hero-content">
-            <div className="hero-badge">
-            </div>
             <h1 className="hero-title">
               Learn Any<br/>Language with<br/>
               <span className="gradient-text">Fluto AI</span>
