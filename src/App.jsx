@@ -18,10 +18,6 @@ function App() {
         <Route path="/programs" element={<Programs />} />
         <Route path="/programs/:slug" element={<ProgramDetail />} />
         <Route path="/institutions" element={<Institutions />} />
-        <Route path="/privacy-policy" element={<LegalPage />} />
-<Route path="/refund-policy" element={<LegalPage />} />
-<Route path="/terms-and-conditions" element={<LegalPage />} />
-<Route path="/terms-of-use" element={<LegalPage />} />
 <Route path="/privacy-policy" element={<LegalPage slug="privacy-policy" />} />
 <Route path="/refund-policy" element={<LegalPage slug="refund-policy" />} />
 <Route path="/terms-and-conditions" element={<LegalPage slug="terms-and-conditions" />} />
