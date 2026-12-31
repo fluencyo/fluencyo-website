@@ -1,3 +1,4 @@
+
 import { Routes, Route } from "react-router-dom";
 import "./App.css";
 import Nav from "./components/Nav";
@@ -18,14 +19,17 @@ function App() {
         <Route path="/programs" element={<Programs />} />
         <Route path="/programs/:slug" element={<ProgramDetail />} />
         <Route path="/institutions" element={<Institutions />} />
-<Route path="/privacy-policy" element={<LegalPage slug="privacy-policy" />} />
-<Route path="/refund-policy" element={<LegalPage slug="refund-policy" />} />
-<Route path="/terms-and-conditions" element={<LegalPage slug="terms-and-conditions" />} />
-<Route path="/terms-of-use" element={<LegalPage slug="terms-of-use" />} />
+
+        <Route path="/privacy-policy" element={<LegalPage slug="privacy-policy" />} />
+        <Route path="/refund-policy" element={<LegalPage slug="refund-policy" />} />
+        <Route path="/terms-and-conditions" element={<LegalPage slug="terms-and-conditions" />} />
+        <Route path="/terms-of-use" element={<LegalPage slug="terms-of-use" />} />
+        <Route path="/delete-account" element={<LegalPage slug="delete-account" />} />
       </Routes>
       <Footer />
       <ChatWidget />
     </>
   );
 }
+
 export default App;
